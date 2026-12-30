@@ -1,0 +1,2 @@
+Équilibre V1.0 — Version officielle
+Déployer les sept fichiers à la racine du dépôt. La base Supabase doit déjà disposer du schéma anonymisé et des paramètres privés. Aucune nouvelle migration requise pour une installation déjà migrée. Actualiser le navigateur et vérifier la version 1.0. Personne A = vert, personne B = bleu. Ne jamais publier de sauvegarde CSV ni de clé secrète. La clé publishable est publique par conception. Les données et les paramètres sont protégés par RLS.
